@@ -1,7 +1,7 @@
 (function () {
     const OFFER_ID = "dunglda-sapo-test-2026";
     const AUTHORIZATION = "RBDZ42ZD4c77BBZo";
-    const WEBHOOK_URL = "https://s2s.dev.masoffer.tech/v2/dunglda-sapo-test-2026/transactions";
+    const WEBHOOK_URL = "https://s2s.dev.masoffer.tech/v1/dunglda-sapo-test-2026/transactions";
 
     const COOKIE_NAME = "mo_traffic_id";
     const COOKIE_DAYS = 7;
