@@ -62,6 +62,7 @@
 
       const payload = {
         offer_id: OFFER_ID,
+        signature: "RBDZ42ZD4c77BBZo",
         transaction_id: orderData.order_name,
         transaction_time: new Date(orderData.created_on).getTime(),
         traffic_id: trafficId,
