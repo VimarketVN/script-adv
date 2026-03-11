@@ -73,7 +73,6 @@
         const res = await fetch(WEBHOOK_URL, {
           method: "POST",
           headers: {
-            "Authorization": AUTHORIZATION,
             "Content-Type": "application/json"
           },
           body: JSON.stringify(payload)
